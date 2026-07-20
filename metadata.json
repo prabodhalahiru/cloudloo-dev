@@ -1,0 +1,7 @@
+{
+  "name": "Cloudloo",
+  "description": "Let’s create something amazing‍ Together.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
